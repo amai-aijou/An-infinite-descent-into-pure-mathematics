@@ -1,0 +1,47 @@
+% 1. DOCUMENT CLASS: Defines the overall layout (article, report, book) and base font size.
+\documentclass[12pt]{article}
+
+% 2. PACKAGES: Like #include or import. These three give you standard math symbols and proof blocks.
+\usepackage{amsmath}   % Core math layouts (aligned equations, fractions, etc.)
+\usepackage{amssymb}   % Extra symbols like \mathbb{N}, \forall, \exists, \subseteq
+\usepackage{amsthm}    % Gives you the \begin{proof} environment and custom theorem blocks
+
+% 3. CUSTOM ENVIRONMENTS: Lets you define numbered "Theorem" and "Definition" boxes.
+\newtheorem{theorem}{Theorem}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+
+% 4. DOCUMENT BODY: Everything before \begin{document} is setup ("preamble"). Everything inside renders.
+\begin{document}
+
+\section{Logic and Sets}
+
+% Inline math goes between single dollar signs: $ ... $
+A set $A$ is a subset of $B$, written $A \subseteq B$, if for every $x \in A$, we have $x \in B$.
+
+% Display math (centered on its own line) goes between \[ ... \]
+\[
+  A \subseteq B \iff \forall x (x \in A \implies x \in B)
+\]
+
+\begin{definition}
+An integer $n \in \mathbb{Z}$ is \textbf{even} if there exists $k \in \mathbb{Z}$ such that $n = 2k$.
+\end{definition}
+
+\begin{theorem}
+If $n \in \mathbb{Z}$ is even, then $n^2$ is even. but is it?
+\end{theorem}
+
+% \begin{proof} automatically adds "Proof." at the start and a QED square at the end.
+\begin{proof}
+Suppose $n \in \mathbb{Z}$ is even. By definition, $n = 2k$ for some $k \in \mathbb{Z}$. 
+% Use 'align*' to line up multiple steps at the '&' symbol (the * hides equation numbers)
+\begin{align*}
+  n^2 &= (2k)^2 \\
+      &= 4k^2 \\
+      &= 2(2k^2)
+\end{align*}
+Since $2k^2 \in \mathbb{Z}$, it follows that $n^2$ is even.
+\end{proof}
+
+\end{document}

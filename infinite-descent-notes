@@ -12,3 +12,18 @@
 
 "Proposition": A statement to which it makes sense to assign a "truth value" (which can be TRUE or FALSE, but not both
 
+"Proof": an argument that demonstrates the truth of a true proposition; uses logical steps that have been agreed upon as valid and verifiable by intended audience as true
+
+"theorem": a key result which is particularly important
+
+"lemma": result that will be used as a step in the proof of a theorem, or a tool for readers to use in their own proofs
+
+"corollary": a result which follows as an immediate consequence of a theorem
+
+"natural number": any positive whole number on the number line, and 0
+  - Closed under addition and multiplication. Subtraction may take it below zero, and division may stop it from being a whole number
+
+"closure"/"closed": a property of two items of a set that, when combined, will always remain part of their set
+
+"integers": whole numbers of any kind, positive or negative, on the number line.
+  - Closed under addition, subtraction, and multiplication. Not division though, as fractions are no longer integers
